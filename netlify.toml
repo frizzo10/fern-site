@@ -33,3 +33,29 @@
   from = "/sw.js"
   to = "https://app.clickpickandcook.com/sw.js"
   status = 200
+
+# Short share links (2026-12-16): myaifern.com/r/<id> etc. 301 to the app's share pages,
+# which carry the photo/title preview tags. r = recipe, c = cookbook, p = week plan, l = shopping list.
+[[redirects]]
+  from = "/r/:id"
+  to = "https://app.clickpickandcook.com/s/r/:id"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/c/:id"
+  to = "https://app.clickpickandcook.com/s/c/:id"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/p/:id"
+  to = "https://app.clickpickandcook.com/s/p/:id"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/l/:id"
+  to = "https://app.clickpickandcook.com/s/l/:id"
+  status = 301
+  force = true
