@@ -107,9 +107,9 @@
       background: var(--green); border-radius: 2px;
     }
     @media (max-width: 900px) {
-      .nav-toggle { display: flex; }
+      .nav-toggle { display: flex; position: relative; z-index: 100; } /* above the open menu, so it can close it */
       .nav-links {
-        position: fixed; top: 0; right: -100%; height: 100vh; width: 70%;
+        display: flex; position: fixed; top: 0; right: -100%; height: 100vh; width: 70%;
         background: var(--cream); flex-direction: column; align-items: flex-start;
         padding: 100px 32px; gap: 24px; transition: right 0.3s ease;
         box-shadow: -8px 0 30px rgba(0,0,0,0.08); z-index: 99;
@@ -879,6 +879,7 @@
       <a href="/#how" class="nav-link">How It Works</a>
       <a href="/#features" class="nav-link">Features</a>
       <a href="/#coupons" class="nav-link">Coupons</a>
+      <a href="/deals" class="nav-link">Boone, NC Deals</a>
       <a href="/product" class="nav-link">Bloggers</a>
       <a href="/app" class="nav-link nav-cta">Start Free — Stays Free</a>
     </div>
