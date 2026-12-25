@@ -73,3 +73,16 @@
   to = "https://app.clickpickandcook.com/deals/:splat"
   status = 200
   force = true
+
+# Grocery contest (2026-12-25): page, rules and entry form, served by the app's server (contest function).
+[[redirects]]
+  from = "/win"
+  to = "https://app.clickpickandcook.com/win"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/win/*"
+  to = "https://app.clickpickandcook.com/win/:splat"
+  status = 200
+  force = true
