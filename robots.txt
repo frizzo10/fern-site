@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://myaifern.com/sitemap.xml
+Sitemap: https://myaifern.com/deals/sitemap.xml

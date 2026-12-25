@@ -59,3 +59,17 @@
   to = "https://app.clickpickandcook.com/s/l/:id"
   status = 301
   force = true
+
+# Weekly store deal pages (2026-12-25): built from scanned circulars by the app's server
+# (deal-pages-build + deal-page functions) and shown here so Google files them under myaifern.com.
+[[redirects]]
+  from = "/deals"
+  to = "https://app.clickpickandcook.com/deals"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/deals/*"
+  to = "https://app.clickpickandcook.com/deals/:splat"
+  status = 200
+  force = true
